@@ -1,0 +1,9 @@
+{
+  "skipped": true,
+  "reason": "source unchanged since 2026-12-19T16:00:29 (68 records)",
+  "source_name": "REST",
+  "written_at": "2026-12-20T16:00:28",
+  "prior_ingested_at": "2026-12-19T16:00:29",
+  "prior_source_name": "REST",
+  "records_parsed": "68"
+}
